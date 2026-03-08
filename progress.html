@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Progress — SQL Learning Platform</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body class="progress-body">
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-title">SQL Learning Platform</div>
+        <div class="brand-subtitle">Your progress</div>
+      </div>
+      <div class="topbar-right">
+        <a href="./index.html" class="button">← Back to Problems</a>
+      </div>
+    </header>
+
+    <div class="progress-page">
+      <section class="progress-section">
+        <h2 class="progress-heading">Overall Progress</h2>
+        <div class="progress-summary-grid">
+          <div class="progress-stat-card">
+            <div id="totalSolved" class="progress-stat-value">0</div>
+            <div class="progress-stat-label">Solved</div>
+          </div>
+          <div class="progress-stat-card">
+            <div id="totalProblems" class="progress-stat-value">0</div>
+            <div class="progress-stat-label">Total Problems</div>
+          </div>
+          <div class="progress-stat-card">
+            <div id="totalPercent" class="progress-stat-value">0%</div>
+            <div class="progress-stat-label">Completion</div>
+          </div>
+        </div>
+        <div class="progress-bar-row">
+          <div class="progress-bar-track">
+            <div id="overallBar" class="progress-bar-fill progress-bar-overall" style="width: 0%"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="progress-section">
+        <h2 class="progress-heading">Progress by Difficulty</h2>
+        <div class="progress-diff-list">
+          <div class="progress-diff-row">
+            <span class="pill pill-easy">Easy</span>
+            <div class="progress-bar-track">
+              <div id="easyBar" class="progress-bar-fill progress-bar-easy" style="width: 0%"></div>
+            </div>
+            <span id="easyLabel" class="progress-diff-label">0 / 0</span>
+          </div>
+          <div class="progress-diff-row">
+            <span class="pill pill-medium">Medium</span>
+            <div class="progress-bar-track">
+              <div id="mediumBar" class="progress-bar-fill progress-bar-medium" style="width: 0%"></div>
+            </div>
+            <span id="mediumLabel" class="progress-diff-label">0 / 0</span>
+          </div>
+          <div class="progress-diff-row">
+            <span class="pill pill-hard">Hard</span>
+            <div class="progress-bar-track">
+              <div id="hardBar" class="progress-bar-fill progress-bar-hard" style="width: 0%"></div>
+            </div>
+            <span id="hardLabel" class="progress-diff-label">0 / 0</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="progress-section">
+        <h2 class="progress-heading">Solved Problems</h2>
+        <div id="solvedListWrap">
+          <p class="muted" id="noSolvedMsg">No problems solved yet. Go solve some!</p>
+        </div>
+      </section>
+    </div>
+
+    <script type="module" src="./progress.js"></script>
+  </body>
+</html>

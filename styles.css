@@ -587,6 +587,172 @@ body {
   color: var(--text);
 }
 
+/* ── Progress page ────────────────────────────────────────────── */
+
+.progress-body {
+  overflow: auto;
+}
+
+.progress-page {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 24px 18px 48px;
+  display: grid;
+  gap: 24px;
+}
+
+.progress-section {
+  padding: 18px 20px;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  background: rgba(16, 26, 46, 0.35);
+  box-shadow: var(--shadow);
+}
+
+.progress-heading {
+  margin: 0 0 16px;
+  font-size: 16px;
+  color: var(--text);
+}
+
+.progress-summary-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+  margin-bottom: 16px;
+}
+
+.progress-stat-card {
+  padding: 14px 16px;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  background: rgba(11, 18, 32, 0.4);
+  text-align: center;
+}
+
+.progress-stat-value {
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--accent);
+  line-height: 1.2;
+}
+
+.progress-stat-label {
+  margin-top: 4px;
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.progress-bar-track {
+  flex: 1 1 auto;
+  height: 10px;
+  border-radius: 999px;
+  background: rgba(16, 26, 46, 0.65);
+  border: 1px solid var(--border);
+  overflow: hidden;
+}
+
+.progress-bar-fill {
+  height: 100%;
+  border-radius: 999px;
+  transition: width 0.4s ease;
+}
+
+.progress-bar-overall {
+  background: linear-gradient(90deg, var(--accent-2), var(--accent));
+}
+
+.progress-bar-easy {
+  background: rgba(74, 222, 128, 0.7);
+}
+
+.progress-bar-medium {
+  background: rgba(119, 167, 255, 0.7);
+}
+
+.progress-bar-hard {
+  background: rgba(251, 113, 133, 0.7);
+}
+
+.progress-bar-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.progress-diff-list {
+  display: grid;
+  gap: 12px;
+}
+
+.progress-diff-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.progress-diff-label {
+  width: 50px;
+  text-align: right;
+  font-size: 12px;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.solved-diff-heading {
+  margin: 12px 0 8px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--muted);
+}
+
+.solved-diff-heading:first-child {
+  margin-top: 0;
+}
+
+.solved-problem-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 6px;
+}
+
+.solved-problem-link {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 9px 12px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: rgba(16, 26, 46, 0.45);
+  color: var(--text);
+  text-decoration: none;
+  font-size: 13px;
+  transition: border-color 0.15s;
+}
+
+.solved-problem-link:hover {
+  border-color: rgba(119, 167, 255, 0.55);
+}
+
+.solved-problem-id {
+  font-family: var(--mono);
+  font-size: 11px;
+  color: var(--muted);
+  white-space: nowrap;
+}
+
+.solved-problem-title {
+  flex: 1 1 auto;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* ── End progress page ────────────────────────────────────────── */
+
 @media (max-width: 1020px) {
   .layout {
     grid-template-columns: 1fr;
