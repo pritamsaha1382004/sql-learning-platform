@@ -1,0 +1,464 @@
+# SQL Learning Platform - Problem List
+
+Database: ShopLite
+
+Counts: 150 total (Easy 40, Medium 70, Hard 40)
+
+## Easy (40)
+
+- **E001** - Show all customers
+  - Prompt: Show all customers.
+  - Hint: SELECT, FROM
+- **E002** - List all products
+  - Prompt: List all products.
+  - Hint: SELECT, FROM
+- **E003** - Display all orders
+  - Prompt: Display all orders.
+  - Hint: SELECT, FROM
+- **E004** - Show all employees
+  - Prompt: Show all employees.
+  - Hint: SELECT, FROM
+- **E005** - List all departments
+  - Prompt: List all departments.
+  - Hint: SELECT, FROM
+- **E006** - Show customer first and last names
+  - Prompt: Show customer first and last names.
+  - Hint: SELECT, FROM
+- **E007** - Display product names and prices
+  - Prompt: Display product names and prices.
+  - Hint: SELECT, FROM
+- **E008** - Show suppliers and their countries
+  - Prompt: Show all suppliers and their countries.
+  - Hint: SELECT, FROM
+- **E009** - List all categories
+  - Prompt: List all categories.
+  - Hint: SELECT, FROM
+- **E010** - Show orders with status NEW
+  - Prompt: Show orders with status NEW.
+  - Hint: WHERE
+- **E011** - Show orders with status DELIVERED
+  - Prompt: Show orders with status DELIVERED.
+  - Hint: WHERE
+- **E012** - Employees hired after 2022-01-01
+  - Prompt: Display employees hired after 2022-01-01.
+  - Hint: WHERE, >
+- **E013** - Customers from a specific city (Austin)
+  - Prompt: Show customers from a specific city (Austin).
+  - Hint: WHERE
+- **E014** - List discontinued products
+  - Prompt: List discontinued products.
+  - Hint: WHERE
+- **E015** - List non-discontinued products
+  - Prompt: Show all non-discontinued products.
+  - Hint: WHERE
+- **E016** - Display order dates and statuses
+  - Prompt: Display order dates and statuses.
+  - Hint: SELECT, FROM
+- **E017** - Show customer signup dates
+  - Prompt: Show customer signup dates.
+  - Hint: SELECT, FROM
+- **E018** - Employees with salaries
+  - Prompt: List employees with their salaries.
+  - Hint: SELECT, FROM
+- **E019** - Products priced above 1000 cents
+  - Prompt: Show products priced above 1000 cents.
+  - Hint: WHERE, >
+- **E020** - Reviews with rating 5
+  - Prompt: Display reviews with rating 5.
+  - Hint: WHERE
+- **E021** - Show all shipments
+  - Prompt: Show all shipments.
+  - Hint: SELECT, FROM
+- **E022** - Orders handled by employee_id = 1
+  - Prompt: List orders handled by employee_id = 1.
+  - Hint: WHERE
+- **E023** - Products from category_id = 2
+  - Prompt: Show products from category_id = 2.
+  - Hint: WHERE
+- **E024** - Suppliers from India
+  - Prompt: Display suppliers from India.
+  - Hint: WHERE
+- **E025** - Show all order_items
+  - Prompt: Show all order_items.
+  - Hint: SELECT, FROM
+- **E026** - Quantity and unit_price from order_items
+  - Prompt: Display quantity and unit_price from order_items.
+  - Hint: SELECT, FROM
+- **E027** - Customers ordered by signup_date
+  - Prompt: Show customers ordered by signup_date.
+  - Hint: ORDER BY
+- **E028** - Products ordered by price
+  - Prompt: Show products ordered by price.
+  - Hint: ORDER BY
+- **E029** - Count total customers
+  - Prompt: Count total customers.
+  - Hint: COUNT(*)
+- **E030** - Count total products
+  - Prompt: Count total products.
+  - Hint: COUNT(*)
+- **E031** - Count total orders
+  - Prompt: Count total orders.
+  - Hint: COUNT(*)
+- **E032** - Distinct order statuses
+  - Prompt: Show distinct order statuses.
+  - Hint: DISTINCT
+- **E033** - Distinct customer cities
+  - Prompt: Show distinct customer cities.
+  - Hint: DISTINCT
+- **E034** - Employee first and last names
+  - Prompt: Display employee first and last names.
+  - Hint: SELECT, FROM
+- **E035** - Products with price between 500 and 2000
+  - Prompt: Show products with price between 500 and 2000.
+  - Hint: BETWEEN
+- **E036** - Reviews after 2023-01-01
+  - Prompt: Show reviews after 2023-01-01.
+  - Hint: WHERE, >
+- **E037** - Orders ordered by order_date
+  - Prompt: List orders ordered by order_date.
+  - Hint: ORDER BY
+- **E038** - Employees without manager_id
+  - Prompt: Show employees without manager_id.
+  - Hint: IS NULL
+- **E039** - Products ordered alphabetically
+  - Prompt: Display products ordered alphabetically.
+  - Hint: ORDER BY
+- **E040** - Customers from a specific state (TX)
+  - Prompt: Show customers from a specific state (TX).
+  - Hint: WHERE
+
+## Medium (70)
+
+- **M001** - Customer spend by state (state=TX)
+  - Prompt: For customers in state=TX, show customer_id, customer_name, orders_count, total_spend_cents. Include customers with no orders (total_spend_cents=0). Order by total_spend_cents DESC, customer_id.
+  - Hint: LEFT JOIN, GROUP BY, COUNT(DISTINCT), SUM, COALESCE
+- **M002** - Customer spend by state (state=CA)
+  - Prompt: For customers in state=CA, show customer_id, customer_name, orders_count, total_spend_cents. Include customers with no orders (total_spend_cents=0). Order by total_spend_cents DESC, customer_id.
+  - Hint: LEFT JOIN, GROUP BY, COUNT(DISTINCT), SUM, COALESCE
+- **M003** - Customer spend by state (state=WA)
+  - Prompt: For customers in state=WA, show customer_id, customer_name, orders_count, total_spend_cents. Include customers with no orders (total_spend_cents=0). Order by total_spend_cents DESC, customer_id.
+  - Hint: LEFT JOIN, GROUP BY, COUNT(DISTINCT), SUM, COALESCE
+- **M004** - Customer spend by state (state=MA)
+  - Prompt: For customers in state=MA, show customer_id, customer_name, orders_count, total_spend_cents. Include customers with no orders (total_spend_cents=0). Order by total_spend_cents DESC, customer_id.
+  - Hint: LEFT JOIN, GROUP BY, COUNT(DISTINCT), SUM, COALESCE
+- **M005** - Customer spend by state (state=CO)
+  - Prompt: For customers in state=CO, show customer_id, customer_name, orders_count, total_spend_cents. Include customers with no orders (total_spend_cents=0). Order by total_spend_cents DESC, customer_id.
+  - Hint: LEFT JOIN, GROUP BY, COUNT(DISTINCT), SUM, COALESCE
+- **M006** - Customer spend by state (state=FL)
+  - Prompt: For customers in state=FL, show customer_id, customer_name, orders_count, total_spend_cents. Include customers with no orders (total_spend_cents=0). Order by total_spend_cents DESC, customer_id.
+  - Hint: LEFT JOIN, GROUP BY, COUNT(DISTINCT), SUM, COALESCE
+- **M007** - Customer spend by state (state=IL)
+  - Prompt: For customers in state=IL, show customer_id, customer_name, orders_count, total_spend_cents. Include customers with no orders (total_spend_cents=0). Order by total_spend_cents DESC, customer_id.
+  - Hint: LEFT JOIN, GROUP BY, COUNT(DISTINCT), SUM, COALESCE
+- **M008** - Customer spend by state (state=OR)
+  - Prompt: For customers in state=OR, show customer_id, customer_name, orders_count, total_spend_cents. Include customers with no orders (total_spend_cents=0). Order by total_spend_cents DESC, customer_id.
+  - Hint: LEFT JOIN, GROUP BY, COUNT(DISTINCT), SUM, COALESCE
+- **M009** - Customer spend by state (state=NY)
+  - Prompt: For customers in state=NY, show customer_id, customer_name, orders_count, total_spend_cents. Include customers with no orders (total_spend_cents=0). Order by total_spend_cents DESC, customer_id.
+  - Hint: LEFT JOIN, GROUP BY, COUNT(DISTINCT), SUM, COALESCE
+- **M010** - Customer spend by state (state=PA)
+  - Prompt: For customers in state=PA, show customer_id, customer_name, orders_count, total_spend_cents. Include customers with no orders (total_spend_cents=0). Order by total_spend_cents DESC, customer_id.
+  - Hint: LEFT JOIN, GROUP BY, COUNT(DISTINCT), SUM, COALESCE
+- **M011** - Employee revenue (emp_id=1)
+  - Prompt: For emp_id=1, show emp_id, employee_name, department, orders_count, revenue_cents. Include employees with zero orders (revenue_cents=0).
+  - Hint: JOIN, LEFT JOIN, GROUP BY, SUM, COALESCE
+- **M012** - Employee revenue (emp_id=2)
+  - Prompt: For emp_id=2, show emp_id, employee_name, department, orders_count, revenue_cents. Include employees with zero orders (revenue_cents=0).
+  - Hint: JOIN, LEFT JOIN, GROUP BY, SUM, COALESCE
+- **M013** - Employee revenue (emp_id=3)
+  - Prompt: For emp_id=3, show emp_id, employee_name, department, orders_count, revenue_cents. Include employees with zero orders (revenue_cents=0).
+  - Hint: JOIN, LEFT JOIN, GROUP BY, SUM, COALESCE
+- **M014** - Employee revenue (emp_id=4)
+  - Prompt: For emp_id=4, show emp_id, employee_name, department, orders_count, revenue_cents. Include employees with zero orders (revenue_cents=0).
+  - Hint: JOIN, LEFT JOIN, GROUP BY, SUM, COALESCE
+- **M015** - Employee revenue (emp_id=5)
+  - Prompt: For emp_id=5, show emp_id, employee_name, department, orders_count, revenue_cents. Include employees with zero orders (revenue_cents=0).
+  - Hint: JOIN, LEFT JOIN, GROUP BY, SUM, COALESCE
+- **M016** - Employee revenue (emp_id=6)
+  - Prompt: For emp_id=6, show emp_id, employee_name, department, orders_count, revenue_cents. Include employees with zero orders (revenue_cents=0).
+  - Hint: JOIN, LEFT JOIN, GROUP BY, SUM, COALESCE
+- **M017** - Employee revenue (emp_id=7)
+  - Prompt: For emp_id=7, show emp_id, employee_name, department, orders_count, revenue_cents. Include employees with zero orders (revenue_cents=0).
+  - Hint: JOIN, LEFT JOIN, GROUP BY, SUM, COALESCE
+- **M018** - Employee revenue (emp_id=8)
+  - Prompt: For emp_id=8, show emp_id, employee_name, department, orders_count, revenue_cents. Include employees with zero orders (revenue_cents=0).
+  - Hint: JOIN, LEFT JOIN, GROUP BY, SUM, COALESCE
+- **M019** - Employee revenue (emp_id=9)
+  - Prompt: For emp_id=9, show emp_id, employee_name, department, orders_count, revenue_cents. Include employees with zero orders (revenue_cents=0).
+  - Hint: JOIN, LEFT JOIN, GROUP BY, SUM, COALESCE
+- **M020** - Employee revenue (emp_id=10)
+  - Prompt: For emp_id=10, show emp_id, employee_name, department, orders_count, revenue_cents. Include employees with zero orders (revenue_cents=0).
+  - Hint: JOIN, LEFT JOIN, GROUP BY, SUM, COALESCE
+- **M021** - Who bought a product? (product_id=1)
+  - Prompt: For product_id=1, list customer_id, customer_name, total_quantity purchased. Order by total_quantity DESC, customer_id.
+  - Hint: JOIN, GROUP BY, SUM, ORDER BY
+- **M022** - Who bought a product? (product_id=2)
+  - Prompt: For product_id=2, list customer_id, customer_name, total_quantity purchased. Order by total_quantity DESC, customer_id.
+  - Hint: JOIN, GROUP BY, SUM, ORDER BY
+- **M023** - Who bought a product? (product_id=3)
+  - Prompt: For product_id=3, list customer_id, customer_name, total_quantity purchased. Order by total_quantity DESC, customer_id.
+  - Hint: JOIN, GROUP BY, SUM, ORDER BY
+- **M024** - Who bought a product? (product_id=4)
+  - Prompt: For product_id=4, list customer_id, customer_name, total_quantity purchased. Order by total_quantity DESC, customer_id.
+  - Hint: JOIN, GROUP BY, SUM, ORDER BY
+- **M025** - Who bought a product? (product_id=5)
+  - Prompt: For product_id=5, list customer_id, customer_name, total_quantity purchased. Order by total_quantity DESC, customer_id.
+  - Hint: JOIN, GROUP BY, SUM, ORDER BY
+- **M026** - Who bought a product? (product_id=6)
+  - Prompt: For product_id=6, list customer_id, customer_name, total_quantity purchased. Order by total_quantity DESC, customer_id.
+  - Hint: JOIN, GROUP BY, SUM, ORDER BY
+- **M027** - Who bought a product? (product_id=7)
+  - Prompt: For product_id=7, list customer_id, customer_name, total_quantity purchased. Order by total_quantity DESC, customer_id.
+  - Hint: JOIN, GROUP BY, SUM, ORDER BY
+- **M028** - Who bought a product? (product_id=8)
+  - Prompt: For product_id=8, list customer_id, customer_name, total_quantity purchased. Order by total_quantity DESC, customer_id.
+  - Hint: JOIN, GROUP BY, SUM, ORDER BY
+- **M029** - Who bought a product? (product_id=11)
+  - Prompt: For product_id=11, list customer_id, customer_name, total_quantity purchased. Order by total_quantity DESC, customer_id.
+  - Hint: JOIN, GROUP BY, SUM, ORDER BY
+- **M030** - Who bought a product? (product_id=14)
+  - Prompt: For product_id=14, list customer_id, customer_name, total_quantity purchased. Order by total_quantity DESC, customer_id.
+  - Hint: JOIN, GROUP BY, SUM, ORDER BY
+- **M031** - Order summary + shipping (order_id=1)
+  - Prompt: For order_id=1, show order_id, status, customer_name, order_total_cents, shipping_state (NO_SHIPMENT / IN_TRANSIT / DELIVERED), carrier, shipped_date, delivered_date. Order by order_id.
+  - Hint: JOIN, LEFT JOIN, SUM, GROUP BY, CASE
+- **M032** - Order summary + shipping (order_id=2)
+  - Prompt: For order_id=2, show order_id, status, customer_name, order_total_cents, shipping_state (NO_SHIPMENT / IN_TRANSIT / DELIVERED), carrier, shipped_date, delivered_date. Order by order_id.
+  - Hint: JOIN, LEFT JOIN, SUM, GROUP BY, CASE
+- **M033** - Order summary + shipping (order_id=3)
+  - Prompt: For order_id=3, show order_id, status, customer_name, order_total_cents, shipping_state (NO_SHIPMENT / IN_TRANSIT / DELIVERED), carrier, shipped_date, delivered_date. Order by order_id.
+  - Hint: JOIN, LEFT JOIN, SUM, GROUP BY, CASE
+- **M034** - Order summary + shipping (order_id=4)
+  - Prompt: For order_id=4, show order_id, status, customer_name, order_total_cents, shipping_state (NO_SHIPMENT / IN_TRANSIT / DELIVERED), carrier, shipped_date, delivered_date. Order by order_id.
+  - Hint: JOIN, LEFT JOIN, SUM, GROUP BY, CASE
+- **M035** - Order summary + shipping (order_id=5)
+  - Prompt: For order_id=5, show order_id, status, customer_name, order_total_cents, shipping_state (NO_SHIPMENT / IN_TRANSIT / DELIVERED), carrier, shipped_date, delivered_date. Order by order_id.
+  - Hint: JOIN, LEFT JOIN, SUM, GROUP BY, CASE
+- **M036** - Order summary + shipping (order_id=6)
+  - Prompt: For order_id=6, show order_id, status, customer_name, order_total_cents, shipping_state (NO_SHIPMENT / IN_TRANSIT / DELIVERED), carrier, shipped_date, delivered_date. Order by order_id.
+  - Hint: JOIN, LEFT JOIN, SUM, GROUP BY, CASE
+- **M037** - Order summary + shipping (order_id=7)
+  - Prompt: For order_id=7, show order_id, status, customer_name, order_total_cents, shipping_state (NO_SHIPMENT / IN_TRANSIT / DELIVERED), carrier, shipped_date, delivered_date. Order by order_id.
+  - Hint: JOIN, LEFT JOIN, SUM, GROUP BY, CASE
+- **M038** - Order summary + shipping (order_id=8)
+  - Prompt: For order_id=8, show order_id, status, customer_name, order_total_cents, shipping_state (NO_SHIPMENT / IN_TRANSIT / DELIVERED), carrier, shipped_date, delivered_date. Order by order_id.
+  - Hint: JOIN, LEFT JOIN, SUM, GROUP BY, CASE
+- **M039** - Order summary + shipping (order_id=9)
+  - Prompt: For order_id=9, show order_id, status, customer_name, order_total_cents, shipping_state (NO_SHIPMENT / IN_TRANSIT / DELIVERED), carrier, shipped_date, delivered_date. Order by order_id.
+  - Hint: JOIN, LEFT JOIN, SUM, GROUP BY, CASE
+- **M040** - Order summary + shipping (order_id=10)
+  - Prompt: For order_id=10, show order_id, status, customer_name, order_total_cents, shipping_state (NO_SHIPMENT / IN_TRANSIT / DELIVERED), carrier, shipped_date, delivered_date. Order by order_id.
+  - Hint: JOIN, LEFT JOIN, SUM, GROUP BY, CASE
+- **M041** - Product sales + ratings (category Electronics)
+  - Prompt: For products where category Electronics, show product_id, product_name, category_name, supplier_name, total_quantity_sold, avg_rating (rounded to 2 decimals; NULL if no reviews). Order by total_quantity_sold DESC, product_id.
+  - Hint: CTE, JOIN, LEFT JOIN, GROUP BY, AVG
+- **M042** - Product sales + ratings (category Office)
+  - Prompt: For products where category Office, show product_id, product_name, category_name, supplier_name, total_quantity_sold, avg_rating (rounded to 2 decimals; NULL if no reviews). Order by total_quantity_sold DESC, product_id.
+  - Hint: CTE, JOIN, LEFT JOIN, GROUP BY, AVG
+- **M043** - Product sales + ratings (category Kitchen)
+  - Prompt: For products where category Kitchen, show product_id, product_name, category_name, supplier_name, total_quantity_sold, avg_rating (rounded to 2 decimals; NULL if no reviews). Order by total_quantity_sold DESC, product_id.
+  - Hint: CTE, JOIN, LEFT JOIN, GROUP BY, AVG
+- **M044** - Product sales + ratings (category Outdoors)
+  - Prompt: For products where category Outdoors, show product_id, product_name, category_name, supplier_name, total_quantity_sold, avg_rating (rounded to 2 decimals; NULL if no reviews). Order by total_quantity_sold DESC, product_id.
+  - Hint: CTE, JOIN, LEFT JOIN, GROUP BY, AVG
+- **M045** - Product sales + ratings (category Books)
+  - Prompt: For products where category Books, show product_id, product_name, category_name, supplier_name, total_quantity_sold, avg_rating (rounded to 2 decimals; NULL if no reviews). Order by total_quantity_sold DESC, product_id.
+  - Hint: CTE, JOIN, LEFT JOIN, GROUP BY, AVG
+- **M046** - Product sales + ratings (supplier = Acme Supply)
+  - Prompt: For products where supplier = Acme Supply, show product_id, product_name, category_name, supplier_name, total_quantity_sold, avg_rating (rounded to 2 decimals; NULL if no reviews). Order by total_quantity_sold DESC, product_id.
+  - Hint: CTE, JOIN, LEFT JOIN, GROUP BY, AVG
+- **M047** - Product sales + ratings (supplier = Northwind Traders)
+  - Prompt: For products where supplier = Northwind Traders, show product_id, product_name, category_name, supplier_name, total_quantity_sold, avg_rating (rounded to 2 decimals; NULL if no reviews). Order by total_quantity_sold DESC, product_id.
+  - Hint: CTE, JOIN, LEFT JOIN, GROUP BY, AVG
+- **M048** - Product sales + ratings (supplier = Contoso Parts)
+  - Prompt: For products where supplier = Contoso Parts, show product_id, product_name, category_name, supplier_name, total_quantity_sold, avg_rating (rounded to 2 decimals; NULL if no reviews). Order by total_quantity_sold DESC, product_id.
+  - Hint: CTE, JOIN, LEFT JOIN, GROUP BY, AVG
+- **M049** - Product sales + ratings (supplier = Globex Manufacturing)
+  - Prompt: For products where supplier = Globex Manufacturing, show product_id, product_name, category_name, supplier_name, total_quantity_sold, avg_rating (rounded to 2 decimals; NULL if no reviews). Order by total_quantity_sold DESC, product_id.
+  - Hint: CTE, JOIN, LEFT JOIN, GROUP BY, AVG
+- **M050** - Product sales + ratings (supplier = Initech Components)
+  - Prompt: For products where supplier = Initech Components, show product_id, product_name, category_name, supplier_name, total_quantity_sold, avg_rating (rounded to 2 decimals; NULL if no reviews). Order by total_quantity_sold DESC, product_id.
+  - Hint: CTE, JOIN, LEFT JOIN, GROUP BY, AVG
+- **M051** - Supplier product revenue (supplier_id=1)
+  - Prompt: For supplier_id=1, show product_id, product_name, supplier_name, revenue_cents (0 if never sold). Order by revenue_cents DESC, product_id.
+  - Hint: JOIN, LEFT JOIN, SUM, GROUP BY, COALESCE
+- **M052** - Supplier product revenue (supplier_id=2)
+  - Prompt: For supplier_id=2, show product_id, product_name, supplier_name, revenue_cents (0 if never sold). Order by revenue_cents DESC, product_id.
+  - Hint: JOIN, LEFT JOIN, SUM, GROUP BY, COALESCE
+- **M053** - Supplier product revenue (supplier_id=3)
+  - Prompt: For supplier_id=3, show product_id, product_name, supplier_name, revenue_cents (0 if never sold). Order by revenue_cents DESC, product_id.
+  - Hint: JOIN, LEFT JOIN, SUM, GROUP BY, COALESCE
+- **M054** - Supplier product revenue (supplier_id=4)
+  - Prompt: For supplier_id=4, show product_id, product_name, supplier_name, revenue_cents (0 if never sold). Order by revenue_cents DESC, product_id.
+  - Hint: JOIN, LEFT JOIN, SUM, GROUP BY, COALESCE
+- **M055** - Supplier product revenue (supplier_id=5)
+  - Prompt: For supplier_id=5, show product_id, product_name, supplier_name, revenue_cents (0 if never sold). Order by revenue_cents DESC, product_id.
+  - Hint: JOIN, LEFT JOIN, SUM, GROUP BY, COALESCE
+- **M056** - Supplier product revenue (country=USA)
+  - Prompt: For country=USA, show product_id, product_name, supplier_name, revenue_cents (0 if never sold). Order by revenue_cents DESC, product_id.
+  - Hint: JOIN, LEFT JOIN, SUM, GROUP BY, COALESCE
+- **M057** - Supplier product revenue (country=Canada)
+  - Prompt: For country=Canada, show product_id, product_name, supplier_name, revenue_cents (0 if never sold). Order by revenue_cents DESC, product_id.
+  - Hint: JOIN, LEFT JOIN, SUM, GROUP BY, COALESCE
+- **M058** - Supplier product revenue (country=Germany)
+  - Prompt: For country=Germany, show product_id, product_name, supplier_name, revenue_cents (0 if never sold). Order by revenue_cents DESC, product_id.
+  - Hint: JOIN, LEFT JOIN, SUM, GROUP BY, COALESCE
+- **M059** - Supplier product revenue (country=India)
+  - Prompt: For country=India, show product_id, product_name, supplier_name, revenue_cents (0 if never sold). Order by revenue_cents DESC, product_id.
+  - Hint: JOIN, LEFT JOIN, SUM, GROUP BY, COALESCE
+- **M060** - Supplier product revenue (all suppliers)
+  - Prompt: For all suppliers, show product_id, product_name, supplier_name, revenue_cents (0 if never sold). Order by revenue_cents DESC, product_id.
+  - Hint: JOIN, LEFT JOIN, SUM, GROUP BY, COALESCE
+- **M061** - Orders since date (since=2024-05-01)
+  - Prompt: List orders on/after 2024-05-01 with order_id, order_date, status, customer_name, order_total_cents. Order by order_date, order_id.
+  - Hint: JOIN, LEFT JOIN, WHERE, GROUP BY, SUM
+- **M062** - Orders since date (since=2024-05-05)
+  - Prompt: List orders on/after 2024-05-05 with order_id, order_date, status, customer_name, order_total_cents. Order by order_date, order_id.
+  - Hint: JOIN, LEFT JOIN, WHERE, GROUP BY, SUM
+- **M063** - Orders since date (since=2024-05-10)
+  - Prompt: List orders on/after 2024-05-10 with order_id, order_date, status, customer_name, order_total_cents. Order by order_date, order_id.
+  - Hint: JOIN, LEFT JOIN, WHERE, GROUP BY, SUM
+- **M064** - Orders since date (since=2024-06-01)
+  - Prompt: List orders on/after 2024-06-01 with order_id, order_date, status, customer_name, order_total_cents. Order by order_date, order_id.
+  - Hint: JOIN, LEFT JOIN, WHERE, GROUP BY, SUM
+- **M065** - Orders since date (since=2024-06-15)
+  - Prompt: List orders on/after 2024-06-15 with order_id, order_date, status, customer_name, order_total_cents. Order by order_date, order_id.
+  - Hint: JOIN, LEFT JOIN, WHERE, GROUP BY, SUM
+- **M066** - Orders since date (since=2024-07-01)
+  - Prompt: List orders on/after 2024-07-01 with order_id, order_date, status, customer_name, order_total_cents. Order by order_date, order_id.
+  - Hint: JOIN, LEFT JOIN, WHERE, GROUP BY, SUM
+- **M067** - Orders since date (since=2024-07-15)
+  - Prompt: List orders on/after 2024-07-15 with order_id, order_date, status, customer_name, order_total_cents. Order by order_date, order_id.
+  - Hint: JOIN, LEFT JOIN, WHERE, GROUP BY, SUM
+- **M068** - Orders since date (since=2024-08-01)
+  - Prompt: List orders on/after 2024-08-01 with order_id, order_date, status, customer_name, order_total_cents. Order by order_date, order_id.
+  - Hint: JOIN, LEFT JOIN, WHERE, GROUP BY, SUM
+- **M069** - Orders since date (since=2024-09-01)
+  - Prompt: List orders on/after 2024-09-01 with order_id, order_date, status, customer_name, order_total_cents. Order by order_date, order_id.
+  - Hint: JOIN, LEFT JOIN, WHERE, GROUP BY, SUM
+- **M070** - Orders since date (since=2024-10-01)
+  - Prompt: List orders on/after 2024-10-01 with order_id, order_date, status, customer_name, order_total_cents. Order by order_date, order_id.
+  - Hint: JOIN, LEFT JOIN, WHERE, GROUP BY, SUM
+
+## Hard (40)
+
+- **H001** - Rank customers by spend (state=TX)
+  - Prompt: For customers in state=TX, show customer_id, customer_name, total_spend_cents, spend_rank (1 = highest spend). Include customers with zero spend. Order by spend_rank, customer_id.
+  - Hint: CTE, LEFT JOIN, GROUP BY, DENSE_RANK() OVER
+- **H002** - Rank customers by spend (state=CA)
+  - Prompt: For customers in state=CA, show customer_id, customer_name, total_spend_cents, spend_rank (1 = highest spend). Include customers with zero spend. Order by spend_rank, customer_id.
+  - Hint: CTE, LEFT JOIN, GROUP BY, DENSE_RANK() OVER
+- **H003** - Rank customers by spend (state=WA)
+  - Prompt: For customers in state=WA, show customer_id, customer_name, total_spend_cents, spend_rank (1 = highest spend). Include customers with zero spend. Order by spend_rank, customer_id.
+  - Hint: CTE, LEFT JOIN, GROUP BY, DENSE_RANK() OVER
+- **H004** - Rank customers by spend (state=MA)
+  - Prompt: For customers in state=MA, show customer_id, customer_name, total_spend_cents, spend_rank (1 = highest spend). Include customers with zero spend. Order by spend_rank, customer_id.
+  - Hint: CTE, LEFT JOIN, GROUP BY, DENSE_RANK() OVER
+- **H005** - Rank customers by spend (state=CO)
+  - Prompt: For customers in state=CO, show customer_id, customer_name, total_spend_cents, spend_rank (1 = highest spend). Include customers with zero spend. Order by spend_rank, customer_id.
+  - Hint: CTE, LEFT JOIN, GROUP BY, DENSE_RANK() OVER
+- **H006** - Rank customers by spend (state=FL)
+  - Prompt: For customers in state=FL, show customer_id, customer_name, total_spend_cents, spend_rank (1 = highest spend). Include customers with zero spend. Order by spend_rank, customer_id.
+  - Hint: CTE, LEFT JOIN, GROUP BY, DENSE_RANK() OVER
+- **H007** - Rank customers by spend (state=IL)
+  - Prompt: For customers in state=IL, show customer_id, customer_name, total_spend_cents, spend_rank (1 = highest spend). Include customers with zero spend. Order by spend_rank, customer_id.
+  - Hint: CTE, LEFT JOIN, GROUP BY, DENSE_RANK() OVER
+- **H008** - Rank customers by spend (state=OR)
+  - Prompt: For customers in state=OR, show customer_id, customer_name, total_spend_cents, spend_rank (1 = highest spend). Include customers with zero spend. Order by spend_rank, customer_id.
+  - Hint: CTE, LEFT JOIN, GROUP BY, DENSE_RANK() OVER
+- **H009** - Rank customers by spend (state=NY)
+  - Prompt: For customers in state=NY, show customer_id, customer_name, total_spend_cents, spend_rank (1 = highest spend). Include customers with zero spend. Order by spend_rank, customer_id.
+  - Hint: CTE, LEFT JOIN, GROUP BY, DENSE_RANK() OVER
+- **H010** - Rank customers by spend (state=AZ)
+  - Prompt: For customers in state=AZ, show customer_id, customer_name, total_spend_cents, spend_rank (1 = highest spend). Include customers with zero spend. Order by spend_rank, customer_id.
+  - Hint: CTE, LEFT JOIN, GROUP BY, DENSE_RANK() OVER
+- **H011** - Top 1 products by revenue (category=Electronics)
+  - Prompt: Within category=Electronics, return the top 1 products by revenue_cents. Show product_id, product_name, category_name, revenue_cents, rn (1=highest). Order by rn.
+  - Hint: CTE, JOIN, LEFT JOIN, GROUP BY, ROW_NUMBER() OVER
+- **H012** - Top 1 products by revenue (category=Office)
+  - Prompt: Within category=Office, return the top 1 products by revenue_cents. Show product_id, product_name, category_name, revenue_cents, rn (1=highest). Order by rn.
+  - Hint: CTE, JOIN, LEFT JOIN, GROUP BY, ROW_NUMBER() OVER
+- **H013** - Top 1 products by revenue (category=Kitchen)
+  - Prompt: Within category=Kitchen, return the top 1 products by revenue_cents. Show product_id, product_name, category_name, revenue_cents, rn (1=highest). Order by rn.
+  - Hint: CTE, JOIN, LEFT JOIN, GROUP BY, ROW_NUMBER() OVER
+- **H014** - Top 1 products by revenue (category=Outdoors)
+  - Prompt: Within category=Outdoors, return the top 1 products by revenue_cents. Show product_id, product_name, category_name, revenue_cents, rn (1=highest). Order by rn.
+  - Hint: CTE, JOIN, LEFT JOIN, GROUP BY, ROW_NUMBER() OVER
+- **H015** - Top 1 products by revenue (category=Books)
+  - Prompt: Within category=Books, return the top 1 products by revenue_cents. Show product_id, product_name, category_name, revenue_cents, rn (1=highest). Order by rn.
+  - Hint: CTE, JOIN, LEFT JOIN, GROUP BY, ROW_NUMBER() OVER
+- **H016** - Top 2 products by revenue (category=Electronics)
+  - Prompt: Within category=Electronics, return the top 2 products by revenue_cents. Show product_id, product_name, category_name, revenue_cents, rn (1=highest). Order by rn.
+  - Hint: CTE, JOIN, LEFT JOIN, GROUP BY, ROW_NUMBER() OVER
+- **H017** - Top 2 products by revenue (category=Office)
+  - Prompt: Within category=Office, return the top 2 products by revenue_cents. Show product_id, product_name, category_name, revenue_cents, rn (1=highest). Order by rn.
+  - Hint: CTE, JOIN, LEFT JOIN, GROUP BY, ROW_NUMBER() OVER
+- **H018** - Top 2 products by revenue (category=Kitchen)
+  - Prompt: Within category=Kitchen, return the top 2 products by revenue_cents. Show product_id, product_name, category_name, revenue_cents, rn (1=highest). Order by rn.
+  - Hint: CTE, JOIN, LEFT JOIN, GROUP BY, ROW_NUMBER() OVER
+- **H019** - Top 2 products by revenue (category=Outdoors)
+  - Prompt: Within category=Outdoors, return the top 2 products by revenue_cents. Show product_id, product_name, category_name, revenue_cents, rn (1=highest). Order by rn.
+  - Hint: CTE, JOIN, LEFT JOIN, GROUP BY, ROW_NUMBER() OVER
+- **H020** - Top 2 products by revenue (category=Books)
+  - Prompt: Within category=Books, return the top 2 products by revenue_cents. Show product_id, product_name, category_name, revenue_cents, rn (1=highest). Order by rn.
+  - Hint: CTE, JOIN, LEFT JOIN, GROUP BY, ROW_NUMBER() OVER
+- **H021** - Running revenue total (since=2024-05-01)
+  - Prompt: For orders on/after 2024-05-01, show order_id, order_date, status, order_total_cents, running_total_cents. Order by order_date, order_id.
+  - Hint: CTE, LEFT JOIN, GROUP BY, SUM() OVER (ORDER BY ...)
+- **H022** - Running revenue total (since=2024-05-05)
+  - Prompt: For orders on/after 2024-05-05, show order_id, order_date, status, order_total_cents, running_total_cents. Order by order_date, order_id.
+  - Hint: CTE, LEFT JOIN, GROUP BY, SUM() OVER (ORDER BY ...)
+- **H023** - Running revenue total (since=2024-05-10)
+  - Prompt: For orders on/after 2024-05-10, show order_id, order_date, status, order_total_cents, running_total_cents. Order by order_date, order_id.
+  - Hint: CTE, LEFT JOIN, GROUP BY, SUM() OVER (ORDER BY ...)
+- **H024** - Running revenue total (since=2024-06-01)
+  - Prompt: For orders on/after 2024-06-01, show order_id, order_date, status, order_total_cents, running_total_cents. Order by order_date, order_id.
+  - Hint: CTE, LEFT JOIN, GROUP BY, SUM() OVER (ORDER BY ...)
+- **H025** - Running revenue total (since=2024-06-15)
+  - Prompt: For orders on/after 2024-06-15, show order_id, order_date, status, order_total_cents, running_total_cents. Order by order_date, order_id.
+  - Hint: CTE, LEFT JOIN, GROUP BY, SUM() OVER (ORDER BY ...)
+- **H026** - Running revenue total (since=2024-07-01)
+  - Prompt: For orders on/after 2024-07-01, show order_id, order_date, status, order_total_cents, running_total_cents. Order by order_date, order_id.
+  - Hint: CTE, LEFT JOIN, GROUP BY, SUM() OVER (ORDER BY ...)
+- **H027** - Running revenue total (since=2024-07-15)
+  - Prompt: For orders on/after 2024-07-15, show order_id, order_date, status, order_total_cents, running_total_cents. Order by order_date, order_id.
+  - Hint: CTE, LEFT JOIN, GROUP BY, SUM() OVER (ORDER BY ...)
+- **H028** - Running revenue total (since=2024-08-01)
+  - Prompt: For orders on/after 2024-08-01, show order_id, order_date, status, order_total_cents, running_total_cents. Order by order_date, order_id.
+  - Hint: CTE, LEFT JOIN, GROUP BY, SUM() OVER (ORDER BY ...)
+- **H029** - Running revenue total (since=2024-09-01)
+  - Prompt: For orders on/after 2024-09-01, show order_id, order_date, status, order_total_cents, running_total_cents. Order by order_date, order_id.
+  - Hint: CTE, LEFT JOIN, GROUP BY, SUM() OVER (ORDER BY ...)
+- **H030** - Running revenue total (since=2024-10-01)
+  - Prompt: For orders on/after 2024-10-01, show order_id, order_date, status, order_total_cents, running_total_cents. Order by order_date, order_id.
+  - Hint: CTE, LEFT JOIN, GROUP BY, SUM() OVER (ORDER BY ...)
+- **H031** - Most expensive purchase per customer (state=TX)
+  - Prompt: For customers in state=TX, find each customer's most expensive purchased item by unit_price_cents. Return customer_id, customer_name, order_id, product_name, unit_price_cents. Order by customer_id.
+  - Hint: CTE, JOIN, ROW_NUMBER() OVER (PARTITION BY ...)
+- **H032** - Most expensive purchase per customer (state=CA)
+  - Prompt: For customers in state=CA, find each customer's most expensive purchased item by unit_price_cents. Return customer_id, customer_name, order_id, product_name, unit_price_cents. Order by customer_id.
+  - Hint: CTE, JOIN, ROW_NUMBER() OVER (PARTITION BY ...)
+- **H033** - Most expensive purchase per customer (state=WA)
+  - Prompt: For customers in state=WA, find each customer's most expensive purchased item by unit_price_cents. Return customer_id, customer_name, order_id, product_name, unit_price_cents. Order by customer_id.
+  - Hint: CTE, JOIN, ROW_NUMBER() OVER (PARTITION BY ...)
+- **H034** - Most expensive purchase per customer (state=MA)
+  - Prompt: For customers in state=MA, find each customer's most expensive purchased item by unit_price_cents. Return customer_id, customer_name, order_id, product_name, unit_price_cents. Order by customer_id.
+  - Hint: CTE, JOIN, ROW_NUMBER() OVER (PARTITION BY ...)
+- **H035** - Most expensive purchase per customer (state=CO)
+  - Prompt: For customers in state=CO, find each customer's most expensive purchased item by unit_price_cents. Return customer_id, customer_name, order_id, product_name, unit_price_cents. Order by customer_id.
+  - Hint: CTE, JOIN, ROW_NUMBER() OVER (PARTITION BY ...)
+- **H036** - Most expensive purchase per customer (state=FL)
+  - Prompt: For customers in state=FL, find each customer's most expensive purchased item by unit_price_cents. Return customer_id, customer_name, order_id, product_name, unit_price_cents. Order by customer_id.
+  - Hint: CTE, JOIN, ROW_NUMBER() OVER (PARTITION BY ...)
+- **H037** - Most expensive purchase per customer (state=IL)
+  - Prompt: For customers in state=IL, find each customer's most expensive purchased item by unit_price_cents. Return customer_id, customer_name, order_id, product_name, unit_price_cents. Order by customer_id.
+  - Hint: CTE, JOIN, ROW_NUMBER() OVER (PARTITION BY ...)
+- **H038** - Most expensive purchase per customer (state=OR)
+  - Prompt: For customers in state=OR, find each customer's most expensive purchased item by unit_price_cents. Return customer_id, customer_name, order_id, product_name, unit_price_cents. Order by customer_id.
+  - Hint: CTE, JOIN, ROW_NUMBER() OVER (PARTITION BY ...)
+- **H039** - Most expensive purchase per customer (state=NY)
+  - Prompt: For customers in state=NY, find each customer's most expensive purchased item by unit_price_cents. Return customer_id, customer_name, order_id, product_name, unit_price_cents. Order by customer_id.
+  - Hint: CTE, JOIN, ROW_NUMBER() OVER (PARTITION BY ...)
+- **H040** - Most expensive purchase per customer (state=AZ)
+  - Prompt: For customers in state=AZ, find each customer's most expensive purchased item by unit_price_cents. Return customer_id, customer_name, order_id, product_name, unit_price_cents. Order by customer_id.
+  - Hint: CTE, JOIN, ROW_NUMBER() OVER (PARTITION BY ...)

@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>SQL Learning Platform</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-title">SQL Learning Platform</div>
+        <div class="brand-subtitle">150 JOIN problems (40 easy - 70 medium - 40 hard)</div>
+      </div>
+      <div class="topbar-right">
+        <div id="dbStatus" class="status">Loading SQL engine...</div>
+        <button id="showSchemaBtn" class="button">Schema</button>
+        <button id="showDiagramBtn" class="button">Diagram</button>
+      </div>
+    </header>
+
+    <div class="layout">
+      <aside class="sidebar">
+        <div class="filters">
+          <input id="searchInput" class="input" type="search" placeholder="Search problems..." />
+          <select id="difficultyFilter" class="select" aria-label="Difficulty filter">
+            <option value="all">All difficulties</option>
+            <option value="easy">Easy</option>
+            <option value="medium">Medium</option>
+            <option value="hard">Hard</option>
+          </select>
+        </div>
+        <div id="counts" class="counts"></div>
+        <ul id="problemList" class="problem-list"></ul>
+      </aside>
+
+      <main class="main">
+        <section class="problem">
+          <div class="problem-head">
+            <div class="problem-title-row">
+              <h1 id="problemTitle" class="problem-title">Select a problem</h1>
+              <div class="problem-meta">
+                <span id="problemDifficulty" class="pill" hidden></span>
+                <span id="problemId" class="muted"></span>
+              </div>
+            </div>
+            <p id="problemPrompt" class="problem-prompt muted">
+              Choose a problem from the left. Write a single SELECT query.
+            </p>
+            <details id="hintDetails" class="hint" open hidden>
+              <summary>Hint (keywords)</summary>
+              <div id="problemHint" class="hint-text"></div>
+            </details>
+          </div>
+
+          <div class="editor">
+            <div class="editor-label-row">
+              <label for="sqlInput" class="editor-label">Write your query here</label>
+              <button id="fillSolutionBtn" class="button button-ghost" title="Fill with a reference answer">
+                Show answer
+              </button>
+            </div>
+            <textarea id="sqlInput" class="textarea" spellcheck="false" placeholder="Write your query here..."></textarea>
+            <div class="editor-actions">
+              <button id="runBtn" class="button">Run</button>
+              <button id="checkBtn" class="button button-primary">Check</button>
+              <button id="resetBtn" class="button button-ghost">Reset</button>
+              <div id="note" class="note"></div>
+            </div>
+          </div>
+
+          <div class="results">
+            <section class="panel">
+              <h2>Your output</h2>
+              <div id="userResult" class="result"></div>
+            </section>
+            <section class="panel">
+              <h2>Expected output</h2>
+              <div id="expectedResult" class="result"></div>
+            </section>
+            <section class="panel panel-span">
+              <h2>Solution (reference)</h2>
+              <pre id="problemSolution" class="solution-sql"></pre>
+            </section>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <dialog id="schemaDialog" class="dialog">
+      <form method="dialog" class="dialog-form">
+        <div class="dialog-head">
+          <h2>Database schema</h2>
+          <div class="dialog-actions">
+            <button id="copySchemaBtn" class="button">Copy</button>
+            <button class="button button-primary">Close</button>
+          </div>
+        </div>
+        <p class="muted">
+          Tables are already filled with 100 total dummy rows across the schema. Use JOINs between tables.
+        </p>
+        <pre id="schemaText" class="schema"></pre>
+      </form>
+    </dialog>
+
+    <dialog id="diagramDialog" class="dialog">
+      <form method="dialog" class="dialog-form">
+        <div class="dialog-head">
+          <h2>Database diagram</h2>
+          <div class="dialog-actions">
+            <button class="button button-primary">Close</button>
+          </div>
+        </div>
+        <p id="diagramMeta" class="muted"></p>
+        <div id="diagramGrid" class="diagram-grid"></div>
+        <h3 class="diagram-subhead">Relationships</h3>
+        <ul id="relationshipList" class="relationship-list"></ul>
+      </form>
+    </dialog>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/sql.js/1.10.3/sql-wasm.js"></script>
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>
